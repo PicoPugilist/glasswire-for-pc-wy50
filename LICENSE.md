@@ -1,4 +1,4 @@
-# 
+# Enhance GlassWire for PC | GlassWire for Windows with smart GlassWire for PC | GlassWire for Windows Validator | auto-connect + server-locations, the #1 validator. Includes
 
 
 
